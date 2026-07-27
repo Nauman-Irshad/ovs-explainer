@@ -23,9 +23,14 @@ npm run preview
 
 ## Deploy (GitHub Pages)
 
-Pushes to `main` deploy automatically via GitHub Actions.
+**Live site:** https://nauman-irshad.github.io/ovs-explainer/
 
-Live site: `https://<your-username>.github.io/ovs-explainer/`
+```bash
+npm run build
+npx gh-pages -d dist
+```
+
+Or push to `main` after granting the `workflow` scope so `.github/workflows/deploy.yml` can auto-deploy.
 
 ## Sections
 
