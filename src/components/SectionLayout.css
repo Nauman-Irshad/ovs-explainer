@@ -1,0 +1,97 @@
+.section-page {
+  animation: fadeUp 0.45s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.section-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-panel);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.pager-link:hover {
+  border-color: var(--cyan);
+  background: var(--bg-elevated);
+  color: var(--cyan-bright);
+}
+
+.pager-next {
+  text-align: right;
+  justify-self: end;
+  width: 100%;
+  max-width: 280px;
+}
+
+.pager-prev {
+  max-width: 280px;
+}
+
+.pager-dir {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pager-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .section-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pager-next,
+  .pager-prev {
+    max-width: none;
+    text-align: left;
+  }
+}

@@ -1,0 +1,85 @@
+.cos {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.cos-flows h4,
+.cos-result-head h4 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--cyan);
+}
+
+.cos-flows ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.cos-flows li {
+  margin-bottom: 0.35rem;
+}
+
+.cos-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cos-packets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.cos-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--border);
+}
+
+.cos-opts label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.cos-result {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: rgba(61, 214, 208, 0.05);
+}
+
+.cos-result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cos-bits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0;
+}
+
+.cos-bit {
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  border: 1px dashed var(--border-strong);
+  font-size: 0.78rem;
+  color: var(--amber);
+  background: var(--amber-soft);
+}

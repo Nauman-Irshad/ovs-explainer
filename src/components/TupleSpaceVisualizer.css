@@ -1,0 +1,102 @@
+.tsv {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tsv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.tsv-packets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tsv-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.tsv-desc {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.tsv-tables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.tsv-tuple {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem;
+  background: rgba(0, 0, 0, 0.25);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tsv-tuple.probing {
+  border-color: var(--amber);
+  box-shadow: 0 0 20px rgba(240, 168, 75, 0.15);
+}
+
+.tsv-tuple.hit {
+  border-color: rgba(78, 207, 138, 0.45);
+}
+
+.tsv-tuple.skipped {
+  opacity: 0.45;
+}
+
+.tsv-tuple-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.tsv-fields {
+  font-size: 0.78rem;
+  color: var(--cyan);
+  margin-bottom: 0.55rem;
+}
+
+.tsv-tuple ul {
+  list-style: none;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+
+.tsv-tuple li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 0.2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.tsv-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  background: rgba(78, 207, 138, 0.08);
+  border: 1px solid rgba(78, 207, 138, 0.25);
+}
